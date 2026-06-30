@@ -41,13 +41,9 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kushagra-baranwal&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kushagra-baranwal&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushagra-baranwal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
 
 ---
 
@@ -55,7 +51,7 @@
 
 <p align="center">
   📧 <a href="mailto:reachoutkushagra@gmail.com">reachoutkushagra@gmail.com</a> &nbsp;|&nbsp;
-  📱 +91 6388599707
+  📧 <a href="mailto:241220032@nitdelhi.ac.in">241220032@nitdelhi.ac.in</a> 
 </p>
 
 <p align="center"><i>⭐️ From <a href="https://github.com/kushagra-baranwal">kushagra-baranwal</a></i></p>
