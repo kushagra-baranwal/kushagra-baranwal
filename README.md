@@ -31,13 +31,6 @@
 
 ---
 
-### 🔥 Featured Projects
-
-- **[PotatoScan AI](https://github.com/kushagra-baranwal)** — Custom 6-block residual CNN (10.6M params) trained from scratch for potato leaf disease classification, achieving 99.57% test accuracy. Deployed as a full-stack FastAPI app with an AI advisory chatbot on Hugging Face Spaces.
-- **Cloud-Connected Weather Monitoring System** — End-to-end IoT pipeline from sensor nodes to ThingSpeak cloud dashboards, built during a workshop at AWaDH CPS Lab, NIT Delhi (in collaboration with IIT Ropar).
-
----
-
 ### 📊 GitHub Stats
 
 <p align="center">
